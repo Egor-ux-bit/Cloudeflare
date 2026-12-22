@@ -238,3 +238,7 @@ function getPageHTML(uid, host) {
     'function sa(a,e){A=a;document.querySelectorAll(".t").forEach(function(x){x.classList.remove("act")});e.classList.add("act");rn()}',
     'function rn(){var d=D[A],h="";if(d.w)h+=L+"div class=st"+G+L+"div class=\'ic rd\'"+G+"⚙"+L+"/div"+G+L+"div class=sb"+G+L+"h4"+G+"Предупреждение"+L+"/h4"+G+L+"p"+G+d.w+L+"/p"+G+L+"/div"+G+L+"/div"+G;h+=L+"div class=st"+G+L+"div class=\'ic cy\'"+G+"☁"+L+"/div"+G+L+"div class=sb"+G+L+"h4"+G+"Добавление подписки"+L+"/h4"+G+L+"p"+G+"Нажмите кнопку ниже — приложение откроется, и подписка добавится автоматически."+L+"/p"+G+L+"div class=rw"+G+L+"a class=ab href=\'"+d.s+"\'"+G+"+ Добавить подписку"+L+"/a"+G+L+"/div"+G+L+"/div"+G+L+"/div"+G;if(d.m)h+=L+"div class=st"+G+L+"div class=\'ic cy\'"+G+"⚙"+L+"/div"+G+L+"div class=sb"+G+L+"h4"+G+"Если подписка не добавилась"+L+"/h4"+G+L+"p"+G+d.m+L+"/p"+G+L+"/div"+G+L+"/div"+G;h+=L+"div class=st"+G+L+"div class=\'ic gr\'"+G+"✓"+L+"/div"+G+L+"div class=sb"+G+L+"h4"+G+"Подключение и использование"+L+"/h4"+G+L+"p"+G+d.u+L+"/p"+G+L+"/div"+G+L+"/div"+G;document.getElementById("sc").innerHTML=h}',
     'function cp(x,m){navigator.clipboard.writeText(x);var t=document.getElementById("ts");t.textContent=m;t.classList.add("sh");setTimeout(function(){t.classList.remove("sh")},2200)}',
+    'rn();',
+    lt + '/script' + gt + lt + '/body' + gt + lt + '/html' + gt
+  ].join('');
+}
