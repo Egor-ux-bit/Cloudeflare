@@ -129,7 +129,7 @@ async function handleUDP(webSocket, vlessResp, rawData) {
     const len = new DataView(rawData.slice(i, i + 2).buffer).getUint16(0);
     const query = rawData.slice(i + 2, i + 2 + len);
     i += 2 + len;
-    const resp = await fetch('https://1.1.1', {
+    const resp = await fetch('https://' + '1.1.1.1' + '/dns-query', {
       method: 'POST',
       headers: { 'content-type': 'application/dns-message' },
       body: query
